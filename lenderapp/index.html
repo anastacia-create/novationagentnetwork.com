@@ -78,11 +78,6 @@ p+p{margin-top:16px}
 .ideal li{padding:16px 0 16px 34px;border-bottom:1px solid rgba(255,255,255,.07);position:relative;color:#ddd5c8}
 .ideal li::before{content:'';position:absolute;left:4px;top:26px;width:8px;height:8px;border:1.5px solid var(--gold);transform:rotate(45deg)}
 
-/* lenders */
-.lender{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.lender strong{font-family:var(--serif);font-size:28px;font-weight:600;color:var(--white);display:block;line-height:1.1}
-.lender span{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-
 /* pricing */
 .price{text-align:center;padding:44px 30px}
 .price .amt{font-family:var(--serif);font-size:clamp(52px,7vw,76px);font-weight:600;color:var(--gold-lt);line-height:1}
@@ -185,8 +180,7 @@ footer .id{font-size:9px;letter-spacing:.5em;text-transform:uppercase;color:#4a4
 const CONFIG = {
   // Paste your Apps Script web app URL (the /exec link) after Phase 2.
   endpoint: "",
-  logo: "/lenders/nan-logo.png",
-  lendersPage: "/lenders",
+  logo: "nan-logo.png",
   stats: [
     { n: "257", l: "Agent Partners" },
     { n: "500+", l: "Novation Opportunities Coordinated in 2026" },
@@ -196,8 +190,6 @@ const CONFIG = {
     setup: "$1,500", setupLabel: "One-Time Partnership Setup & Launch",
     monthly: "$500", monthlyUnit: "/ month", monthlyLabel: "Ongoing Marketing Membership"
   },
-  // Approved partners shown on this page. Phase 2 will read these from a shared lenders file.
-  lenders: [{ name: "Daniel Bellomy", firm: "Power Lending" }],
   faq: [
     ["Am I paying for leads?", "No. NAN’s Founding Preferred Lender Membership is a marketing and educational services partnership. It is not a lead generation service or a referral exchange."],
     ["How large is the NAN network?", "NAN currently has 257 agent partners across multiple brokerages nationwide and has coordinated well over 500 novation opportunities in 2026."],
@@ -328,13 +320,12 @@ const CONFIG = {
 </section>
 <div class="rule"><i></i><b></b><i></i></div>
 
-<!-- CURRENT PARTNERS -->
+<!-- PREFERRED LENDER PARTNERS -->
 <section>
   <div class="wrap narrow">
-    <h2>Current Preferred Lending Partners</h2>
-    <p class="lede" style="margin-bottom:34px">NAN’s existing preferred lending partners are featured on our lender resource page.</p>
-    <div id="lenders"></div>
-    <p style="margin-top:30px"><a class="btn" href="/lenders" id="lendersBtn" data-track="view_lenders">View our lending partners</a></p>
+    <h2>Preferred Lender Partners</h2>
+    <p class="lede">NAN maintains a private, agent-facing lender resource directory featuring our participating Preferred Lender Partners.</p>
+    <p>To protect partner privacy, existing partner identities are shared directly with NAN’s licensed real estate agent network rather than published on this prospective lender application page. Participating Preferred Lender Partners are independent lending professionals aligned with NAN’s standards for communication, responsiveness, lending coverage, and agent education.</p>
   </div>
 </section>
 <div class="rule"><i></i><b></b><i></i></div>
@@ -583,8 +574,6 @@ const CONFIG = {
   $('#pMonth').innerHTML=esc(P.monthly)+`<small>${esc(P.monthlyUnit)}</small>`; $('#pMonthL').textContent=P.monthlyLabel;
   $$('[data-p=setup]').forEach(e=>e.textContent=P.setup); $$('[data-p=setupL]').forEach(e=>e.textContent=P.setupLabel);
   $$('[data-p=month]').forEach(e=>e.innerHTML=esc(P.monthly)+`<small style="font-size:.4em">${esc(P.monthlyUnit)}</small>`); $$('[data-p=monthL]').forEach(e=>e.textContent=P.monthlyLabel);
-  $('#lenders').innerHTML=CONFIG.lenders.map(l=>`<div class="card lender"><div><strong>${esc(l.name)}</strong><span>${esc(l.firm)}</span></div></div>`).join('');
-  $('#lendersBtn').href=CONFIG.lendersPage;
   $('#faq').innerHTML=CONFIG.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><div class="ans">${esc(a)}</div></details>`).join('');
   }
   renderSettings();
@@ -593,7 +582,7 @@ const CONFIG = {
     try{
       const j=await (await fetch(CONFIG.endpoint+'?action=settings')).json();
       if(!j||!j.ok) return;
-      ['stats','pricing','faq','lenders'].forEach(k=>{ if(j[k]&&(!Array.isArray(j[k])||j[k].length)) CONFIG[k]=j[k]; });
+      ['stats','pricing','faq'].forEach(k=>{ if(j[k]&&(!Array.isArray(j[k])||j[k].length)) CONFIG[k]=j[k]; });
       renderSettings();
     }catch(e){ /* keep built-in defaults */ }
   })();
