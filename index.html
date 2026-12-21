@@ -1,6 +1,319 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta http-equiv="refresh" content="0; url=/lenders">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novation Agent Network | Nationwide Novation Listing Agent Placement for Investors</title>
+<meta name="description" content="Novation Agent Network connects real estate investors with licensed real estate agents nationwide who understand novation transactions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#080808; --charcoal:#141414; --charcoal-2:#1A1A1A; --surface:#0f0f0f;
+    --gold:#c8a84b; --gold-lt:#e2c87a; --gold-dk:#7a6220;
+    --white:#ffffff; --body:#ece6da; --soft:#d6cfc1; --silver:#cfcfcf;
+    --line:rgba(200,168,75,.34); --line-soft:rgba(255,255,255,.10);
+    --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans:'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--black);scroll-behavior:smooth;overflow-x:hidden}
+  body{background:var(--black);color:var(--body);font-family:var(--sans);font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%;
+       background-image:repeating-linear-gradient(135deg,transparent 0 28px,rgba(255,255,255,.012) 28px 29px)}
+  a{color:inherit}
+  img{max-width:100%;display:block;background:transparent}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px;width:100%}
+  .bar{height:4px;background:linear-gradient(90deg,var(--black),var(--gold-dk) 8%,var(--gold) 30%,var(--gold-lt) 50%,var(--gold) 70%,var(--gold-dk) 92%,var(--black))}
+  :focus-visible{outline:2px solid var(--gold-lt);outline-offset:3px}
+
+  /* header */
+  header.site{position:relative;border-bottom:1px solid var(--line-soft);background:rgba(8,8,8,.96)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:10px;padding-bottom:10px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
+  .brand img{width:56px;height:56px;object-fit:contain;flex:none}
+  .brand .wm{display:flex;flex-direction:column;line-height:1.1}
+  .brand .wm b{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:.14em;color:#f3e8c9;white-space:nowrap}
+  .brand,.brand .wm,.hdr-actions,.hdr-actions .btn,.burger{flex-shrink:0}
+  .brand .wm{flex-shrink:0;white-space:nowrap}
+  .brand .wm span{font-size:9px;letter-spacing:.42em;text-transform:uppercase;color:var(--silver);margin-top:4px;white-space:nowrap}
+  nav.top{display:flex;align-items:center;gap:26px}
+  nav.top a.lnk{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ece6da;text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+  nav.top a.lnk:hover{color:var(--gold-lt);border-bottom-color:var(--gold)}
+  .hdr-actions{display:flex;align-items:center;gap:12px}
+
+  /* hamburger */
+  .burger{display:none;width:46px;height:46px;border:1px solid var(--line);background:#0e0e0e;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
+  .burger span{display:block;width:20px;height:1.5px;background:var(--gold-lt);transition:transform .2s,opacity .2s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  .mmenu{display:none;position:absolute;left:0;right:0;top:100%;z-index:50;background:#0b0b0b;border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.6);padding:8px 20px 20px}
+  .mmenu.open{display:block}
+  .mmenu a{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line-soft);font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#f0ece6;text-decoration:none}
+  .mmenu a::after{content:'\203A';color:var(--gold-lt);font-size:20px;line-height:1}
+  .mmenu a.mportal{margin-top:16px;justify-content:center;border:1px solid var(--gold-lt);color:var(--gold-lt);padding:14px}
+  .mmenu a.mportal::after{content:''}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:16px 30px;border:1px solid var(--gold-lt);background:none;color:var(--gold-lt);text-align:center;white-space:nowrap;transition:filter .2s,background .2s;cursor:pointer;max-width:100%}
+  .btn:hover{background:rgba(200,168,75,.14)}
+  .btn.solid{background:linear-gradient(135deg,#8a6d24 0%,var(--gold) 38%,var(--gold-lt) 62%,#b08f36 100%);color:#14110a;border-color:var(--gold-lt);box-shadow:0 6px 24px rgba(200,168,75,.22)}
+  .btn.solid:hover{filter:brightness(1.07)}
+  .btn.ghost{background:transparent;border-color:rgba(226,200,122,.7);color:var(--gold-lt)}
+  .btn.sm{padding:11px 18px;font-size:11.5px;letter-spacing:.18em}
+
+  /* hero */
+  .hero{position:relative;text-align:center;padding:34px 0 44px;overflow:hidden}
+  .hero::before{content:'';position:absolute;left:50%;top:-60px;transform:translateX(-50%);width:min(720px,120vw);height:min(720px,120vw);background:radial-gradient(circle at center,rgba(200,168,75,.22) 0%,rgba(200,168,75,.09) 35%,rgba(200,168,75,.02) 55%,transparent 70%);pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero-logo{width:150px;height:150px;object-fit:contain;margin:0 auto 16px;filter:drop-shadow(0 0 22px rgba(200,168,75,.28))}
+  .eyebrow{font-weight:600;font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:14px}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.4vw,66px);line-height:1.06;color:var(--white);max-width:940px;margin:0 auto 18px}
+  h1 em{font-style:normal;background:linear-gradient(180deg,#f6e7b4,var(--gold-lt) 40%,#d8b65a 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{font-size:clamp(16px,1.5vw,19px);color:var(--body);max-width:720px;margin:0 auto 28px}
+  .hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hero-note{margin-top:16px;font-size:14px;color:var(--soft)}
+
+  /* credibility */
+  .creds{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#121212,#0c0c0c)}
+  .creds .wrap{display:grid;grid-template-columns:1fr 1fr}
+  .cred{text-align:center;padding:30px 20px}
+  .cred + .cred{border-left:1px solid var(--line)}
+  .cred .n{font-family:var(--serif);font-weight:700;font-size:clamp(50px,5.6vw,72px);line-height:1;background:linear-gradient(180deg,#f6e7b4,var(--gold-lt) 45%,#cfae52);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .cred .l{margin-top:10px;font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#f0ece6}
+
+  /* sections */
+  section.block{padding:80px 0}
+  .sec-head{text-align:center;margin-bottom:44px}
+  .sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,4.6vw,52px);color:var(--white);line-height:1.1;margin-bottom:12px}
+
+  .investors{border-top:1px solid var(--line-soft);background:radial-gradient(ellipse 70% 80% at 50% 0%,rgba(200,168,75,.09),transparent 70%)}
+  .feature{max-width:900px;margin:0 auto;background:linear-gradient(180deg,var(--charcoal-2),var(--charcoal));border:1px solid var(--line);padding:48px 48px 44px;position:relative;text-align:center}
+  .feature::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold-lt),transparent)}
+  .feature h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4.2vw,46px);color:var(--white);line-height:1.12;margin-bottom:16px}
+  .feature p.fp{color:var(--body);font-size:17px;max-width:680px;margin:0 auto 28px}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 32px;text-align:left}
+  .steps li{border:1px solid var(--line-soft);background:#101010;padding:18px 18px 16px}
+  .steps .s{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--gold-lt)}
+  .steps .t{font-weight:600;color:var(--white);font-size:15px;margin:2px 0 4px}
+  .steps .d{font-size:14px;color:var(--soft);line-height:1.6}
+  .feature .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  .grid2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  .grid2 > *{min-width:0}
+  .card{position:relative;background:linear-gradient(180deg,var(--charcoal-2),var(--charcoal));border:1px solid var(--line);padding:34px 30px 30px;display:flex;flex-direction:column}
+  .card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.75}
+  .card .k{font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:12px}
+  .card h3{font-family:var(--serif);font-weight:600;font-size:29px;line-height:1.15;color:var(--white);margin-bottom:12px}
+  .card p{color:var(--body);font-size:15.5px;margin-bottom:24px}
+  .card .actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px}
+  .card .btn{padding:14px 22px;font-size:12px;white-space:normal}
+  .fine{font-size:13px;color:var(--soft);margin-top:14px;line-height:1.6}
+
+  /* portal band */
+  .portal{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:radial-gradient(ellipse 60% 90% at 50% 50%,rgba(200,168,75,.08),transparent 70%),var(--surface)}
+  .portal .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-top:48px;padding-bottom:48px}
+  .portal h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,42px);color:var(--white);line-height:1.1;margin-bottom:8px}
+  .portal p{color:var(--soft);max-width:640px}
+
+  /* footer */
+  footer{padding:48px 0 40px;text-align:center}
+  footer img{width:92px;height:92px;object-fit:contain;margin:0 auto 16px}
+  footer .fname{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:.18em;color:#f3e8c9}
+  footer .fsub{font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--silver);margin:4px 0 18px}
+  footer p{font-size:14px;color:var(--soft);max-width:680px;margin:0 auto 6px}
+  footer .flinks{margin:14px 0 6px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+  footer .flinks a{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-lt);text-decoration:none}
+  footer .flinks a:hover{text-decoration:underline}
+  footer .copy{margin-top:14px;font-size:12px;letter-spacing:.1em;color:#bdb5a8}
+
+  @media (max-width:960px){
+    .grid2{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+  }
+  @media (max-width:860px){
+    nav.top{display:none}
+    .burger{display:inline-flex}
+  }
+  @media (max-width:680px){
+    .wrap{padding:0 20px}
+    body{font-size:16px}
+    .brand{gap:10px}
+    .brand img{width:46px;height:46px}
+    .brand .wm b{font-size:17px}
+    .brand .wm span{letter-spacing:.3em;font-size:8px}
+    .hdr-actions .btn.sm{padding:10px 12px;font-size:10.5px;letter-spacing:.14em}
+    .hero{padding:26px 0 36px}
+    .hero-logo{width:118px;height:118px;margin-bottom:14px}
+    section.block{padding:58px 0}
+    .hero-cta .btn,.feature .actions .btn,.portal .btn{width:100%}
+    .cred{padding:24px 10px}
+    .cred .l{font-size:11px;letter-spacing:.16em}
+    .feature{padding:34px 22px 30px}
+    .portal .wrap{justify-content:center;text-align:center}
+  }
+  @media (max-width:430px){
+    header.site .wrap{gap:10px;padding-left:16px;padding-right:16px}
+    .brand{gap:8px}
+    .brand img{width:40px;height:40px}
+    .brand .wm b{font-size:16px;letter-spacing:.08em}
+    .brand .wm span{font-size:7.5px;letter-spacing:.22em}
+    .hdr-actions{gap:8px}
+    .hdr-actions .btn.sm{padding:10px 10px;font-size:10px;letter-spacing:.1em}
+    .burger{width:42px;height:42px}
+  }
+  @media (max-width:350px){
+    header.site .wrap{gap:8px;padding-left:12px;padding-right:12px}
+    .brand{gap:6px}
+    .brand img{width:36px;height:36px}
+    .brand .wm b{font-size:15px;letter-spacing:.06em}
+    .brand .wm span{font-size:7px;letter-spacing:.18em}
+    .hdr-actions{gap:6px}
+    .hdr-actions .btn.sm{padding:9px 8px;font-size:9.5px;letter-spacing:.08em}
+    .burger{width:40px;height:40px}
+  }
+</style>
 </head>
+<body>
+<div class="bar"></div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Novation Agent Network home">
+      <img src="nan-logo.png" alt="Novation Agent Network logo">
+      <span class="wm"><b>NOVATION</b><span>AGENT NETWORK</span></span>
+    </a>
+    <nav class="top" aria-label="Primary">
+      <a class="lnk" href="#investors">Investors</a>
+      <a class="lnk" href="#agents">Agents</a>
+      <a class="lnk" href="#lender-partners">Lender Partners</a>
+      <a class="lnk" href="#resources">Photography Resources</a>
+    </nav>
+    <div class="hdr-actions">
+      <a class="btn ghost sm" href="https://novationagentnetwork.com/admin/">Portal Login</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mmenu" id="mmenu" aria-label="Mobile">
+    <a href="#investors">Investors</a>
+    <a href="#agents">Agents</a>
+    <a href="#lender-partners">Lender Partners</a>
+    <a href="#resources">Photography Resources</a>
+    <a class="mportal" href="https://novationagentnetwork.com/admin/">Portal Login</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero-logo" src="nan-logo.png" alt="Novation Agent Network: Connected experts. Proven results. Trusted. Verified. Referred.">
+      <p class="eyebrow">For Real Estate Investors</p>
+      <h1>Your Nationwide <em>Novation Agent Network.</em></h1>
+      <p class="lede">Connecting real estate investors with licensed, novation-savvy listing agents nationwide.</p>
+      <div class="hero-cta">
+        <a class="btn solid" href="sms:+16507038494">Text Us About Your Property</a>
+        <a class="btn" href="https://m.me/61597777923955">Send a Private Message</a>
+      </div>
+      <p class="hero-note">Prefer to talk? Call or text 650-703-8494.</p>
+    </div>
+  </section>
+
+  <div class="creds" aria-label="Network credibility">
+    <div class="wrap">
+      <div class="cred"><div class="n">257</div><div class="l">Agent Partners Nationwide</div></div>
+      <div class="cred"><div class="n">500+</div><div class="l">Novation Opportunities Coordinated in 2026</div></div>
+    </div>
+  </div>
+
+  <section class="block investors" id="investors">
+    <div class="wrap">
+      <div class="feature">
+        <p class="eyebrow">Investor Placement</p>
+        <h2>Nationwide Novation Listing Agent Placement</h2>
+        <p class="fp">Whether you have one property or an active pipeline, start a private conversation with our team. We will learn about your property and help connect you with a licensed agent in your market who understands novation transactions.</p>
+        <ol class="steps">
+          <li><div class="s">1</div><div class="t">Reach Out Privately</div><div class="d">Text us or send a private message with your property location.</div></li>
+          <li><div class="s">2</div><div class="t">Tell Us About the Property</div><div class="d">Share the details our team needs to understand your situation.</div></li>
+          <li><div class="s">3</div><div class="t">Get Connected</div><div class="d">We help connect you with a novation-savvy licensed agent in that market.</div></li>
+        </ol>
+        <div class="actions">
+          <a class="btn solid" href="sms:+16507038494">Text 650-703-8494</a>
+          <a class="btn" href="https://m.me/61597777923955">Message Us on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="network" style="border-top:1px solid var(--line-soft)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">More Ways to Connect</p>
+        <h2>Agents, Lending Professionals &amp; Resources</h2>
+      </div>
+      <div class="grid2">
+        <article class="card" id="agents">
+          <div class="k">Real Estate Agents</div>
+          <h3>Join the Network</h3>
+          <p>Licensed agents interested in joining the Novation Agent Network can start with the partner sign-up.</p>
+          <div class="actions"><a class="btn" href="https://novationagentnetwork.com/agent/">Join the Network</a></div>
+        </article>
+
+        <article class="card" id="lender-partners">
+          <div class="k">Lending Professionals</div>
+          <h3>Preferred Lender Partnerships</h3>
+          <p>A marketing and education partnership for lending professionals who want to build brand recognition and share expertise with licensed agents nationwide.</p>
+          <div class="actions"><a class="btn" href="https://novationagentnetwork.com/lenderapp/">Explore the Partnership</a></div>
+          <p class="fine">Marketing and educational services only. Not a lead generation service or referral exchange.</p>
+        </article>
+
+        <article class="card" id="resources">
+          <div class="k">Resources</div>
+          <h3>Photography Resources</h3>
+          <p>Explore listing photography and related services available through our photography partner page.</p>
+          <div class="actions"><a class="btn" href="https://novationagentnetwork.com/photography/">View Photography Resources</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="portal" id="portal">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="margin-bottom:10px">Authorized Users</p>
+        <h2>Network Portal Login</h2>
+        <p>Agents, investors, and partners with authorized access can sign in to the Novation Agent Network portal with their PIN.</p>
+      </div>
+      <a class="btn ghost" href="https://novationagentnetwork.com/admin/">Portal Login</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="nan-logo.png" alt="">
+    <div class="fname">NOVATION AGENT NETWORK</div>
+    <div class="fsub">Connected Experts. Proven Results.</div>
+    <p>Novation Agent Network is a nationwide network connecting real estate investors with licensed real estate agents.</p>
+    <div class="flinks">
+      <a href="#investors">Investors</a>
+      <a href="https://novationagentnetwork.com/agent/">Agents</a>
+      <a href="https://novationagentnetwork.com/lenderapp/">Lender Partnerships</a>
+      <a href="https://novationagentnetwork.com/photography/">Photography</a>
+      <a href="https://novationagentnetwork.com/admin/">Portal Login</a>
+    </div>
+    <p class="copy">&copy; 2026 Novation Agent Network. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'), m=document.getElementById('mmenu');
+  function set(open){ b.setAttribute('aria-expanded', open?'true':'false'); b.setAttribute('aria-label', open?'Close menu':'Open menu'); m.classList.toggle('open', open); }
+  b.addEventListener('click', function(){ set(b.getAttribute('aria-expanded')!=='true'); });
+  m.addEventListener('click', function(e){ if(e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') set(false); });
+})();
+</script>
+</body>
 </html>
